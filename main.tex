@@ -99,7 +99,7 @@
 
 %-----------RESEARCH PROFILE-----------
 \section{Professional Profile}
-\small{AI Safety Research Engineer with a MASc and over two years of research experience in \textbf{adversarial evaluation, mathematical verification, and experimental software development}. Developed novel training objectives, optimization-based verifiers, and reproducible research pipelines using \textbf{Python, PyTorch, and TensorFlow}, supported by peer-reviewed publications and open-source implementations. Actively expanding into \textbf{LLM and agentic safety research}, including GPU-accelerated verification toward open-weight models such as Qwen and safety in multi-agent ecosystems.}
+\small{Machine Learning Research Engineer with a MASc and over two years of research experience in \textbf{model evaluation, adversarial machine learning, and experimental software development}. Experienced in designing novel learning objectives, developing reproducible evaluation pipelines, benchmarking state-of-the-art models, and investigating model failure modes using \textbf{Python, PyTorch, and Hugging Face Transformers}. Supported by peer-reviewed publications and open-source implementations, with additional software engineering experience in distributed systems, automated testing, and CI/CD. Actively expanding into LLM evaluations, agentic safety, and open-weight model research.}
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -120,10 +120,10 @@
     {Machine Learning Research Assistant}{Sep. 2023 -- Present}
     {Toronto Metropolitan University}{Toronto, ON}
     \resumeItemListStart
-      \resumeItem{Developed, debugged, and maintained \textbf{Python research pipelines} for model training, attack generation, and evaluation using PyTorch and TensorFlow across MNIST, CIFAR-10, and Tiny ImageNet.}
-      \resumeItem{Developed \textbf{CEAR}, a peer-reviewed ensemble defense combining Gaussian augmentation, knowledge distillation, and randomized smoothing to improve certified adversarial robustness.}
-      \resumeItem{Designed \textbf{Dual-CROWN}, a novel certified robust training objective, and co-developed an \textbf{SOCP-based neural-network verifier} to tighten robustness guarantees through sparse conic relaxations.}
-      \resumeItem{Benchmarked \textbf{GPU-based training, verification runtime, and model robustness} against established baselines, analyzing accuracy, reliability, and computational trade-offs.}
+      \resumeItem{Developed and maintained reproducible \textbf{Python/PyTorch evaluation pipelines} for model training, adversarial attack generation, automated benchmarking, and performance analysis across multiple architectures and datasets.}
+      \resumeItem{Developed \textbf{CEAR}, a peer-reviewed ensemble defense, and designed controlled experiments to evaluate adversarial robustness, attack transferability, and defense effectiveness across established baselines.}
+      \resumeItem{Conceived \textbf{Dual-CROWN}, a novel certified robust training objective, and co-developed an SOCP-based neural-network verifier to improve formal robustness guarantees.}
+      \resumeItem{Conducted \textbf{model failure analysis, ablation studies, and sensitivity experiments}, investigating discrepancies between evaluation outcomes, numerical solver behavior, and computational performance.}
     \resumeItemListEnd
 
   \resumeSubheading
@@ -149,7 +149,7 @@
     {Robotic Process Automation Developer Intern}{May 2021 -- Dec. 2021}
     {Royal Bank of Canada (RBC)}{Toronto, ON}
     \resumeItemListStart
-      \resumeItem{Automated application assessments using \textbf{Python and Selenium}, reducing manual testing from \textbf{eight hours to one hour per week}.}
+      \resumeItem{Developed automated testing and evaluation pipelines using \textbf{Python and Selenium}, improving reproducibility and reducing manual application assessments from \textbf{eight hours to one hour per week}.}
       \resumeItem{Developed \textbf{Ansible deployment scripts} for multi-tier applications across RBC infrastructure.}
       \resumeItem{Integrated \textbf{Jenkins, Jira, and UrbanCode Deploy} to automate deployment workflows and improve release consistency.}
     \resumeItemListEnd
@@ -212,22 +212,22 @@
 \resumeSubHeadingListEnd
 
 %-----------PROJECTS-----------
-\section{Selected ML \& Security Projects}
+\section{Selected ML Research \& Engineering Projects}
 \resumeSubHeadingListStart
   \resumeProjectHeading
     {\textbf{\href{https://github.com/SadigDaniel/SOCP}{CoRe-CROWN: Conic-Regularized Certified Robust Training}}}
     {Python, PyTorch}
     \resumeItemListStart
-      \resumeItem{Designed the \textbf{Dual-CROWN training objective} and co-developed a sparse regularizer based on second-order cone constraints to account for interactions between neurons during training.}
-      \resumeItem{Compared trained models on clean accuracy, accuracy under adversarial attack, and certified accuracy to measure how training affected both prediction quality and robustness.}
+      \resumeItem{Designed the \textbf{Dual-CROWN training objective} and co-developed an SOCP-derived regularizer to improve certified adversarial robustness.}
+      \resumeItem{Developed controlled evaluation experiments comparing clean, empirical, and certified accuracy, conducting ablation and sensitivity studies across training methodologies.}
     \resumeItemListEnd
 
   \resumeProjectHeading
     {\textbf{\href{https://github.com/SadigDaniel/SOCP-Verifier}{SOCP Neural Network Verifier}}}
     {Python, PyTorch, CVXPY}
     \resumeItemListStart
-      \resumeItem{Co-developed a verifier that loads a trained classifier and bounds how much a competing class can outscore the correct class when inputs are perturbed.}
-      \resumeItem{Benchmarked sparse relaxations against $\alpha$-$\beta$-CROWN; currently developing a \textbf{GPU-accelerated SOCP solver} to improve scalability toward LLM verification.}
+      \resumeItem{Co-developed an optimization-based neural-network verification framework and automated evaluation pipelines for benchmarking against state-of-the-art verifiers.}
+      \resumeItem{Developing a \textbf{GPU-accelerated SOCP solver}, investigating numerical discrepancies, computational bottlenecks, and evaluation reliability across CPU and GPU implementations.}
     \resumeItemListEnd
 
   \resumeProjectHeading
@@ -235,7 +235,15 @@
     {Research in progress}
     \resumeItemListStart
       \resumeItem{Co-authoring a survey of \textbf{LLM-based agents and multi-agent reinforcement learning}, examining peer learning, shared experience, adaptive routing, and collective behavior.}
-      \resumeItem{Investigating ecosystem-level safety, correlated failures, and evaluation methods, including formal bounds on joint-release risk and finite-horizon safety.}
+      \resumeItem{Investigating evaluation methodologies for agent ecosystems, including correlated failures, collective behavior, joint-release risk, and finite-horizon safety.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/SadigDaniel/ML_AI-Code--Python-/tree/main/QuestionAndAnswer}{DistilBERT Question Answering}}}
+    {Python, PyTorch, Hugging Face Transformers}
+    \resumeItemListStart
+      \resumeItem{Developed an extractive question-answering system using \textbf{DistilBERT, PyTorch, and Hugging Face Transformers} to predict answer spans from question--passage pairs.}
+      \resumeItem{Implemented SQuAD data preprocessing and evaluation of predicted answer positions.}
     \resumeItemListEnd
 
   \resumeProjectHeading
@@ -246,13 +254,6 @@
       \resumeItem{Used RabbitMQ queues to dispatch mine-defusal tasks and return results, allowing rover navigation and defusal work to proceed independently.}
     \resumeItemListEnd
 
-  \resumeProjectHeading
-    {\textbf{\href{https://github.com/SadigDaniel/ML_AI-Code--Python-/tree/main/QuestionAndAnswer}{DistilBERT Question Answering}}}
-    {Python, PyTorch, Hugging Face Transformers}
-    \resumeItemListStart
-      \resumeItem{Built an \textbf{extractive question-answering system} using DistilBERT and a bidirectional GRU to predict answer spans from question--passage pairs.}
-      \resumeItem{Used \textbf{Hugging Face Transformers} for tokenization and model loading, with SQuAD data preprocessing and validation of predicted answer positions.}
-    \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 %-----------TECHNICAL SKILLS-----------
@@ -261,10 +262,10 @@
   \small{\item{
     \textbf{Languages}{: Python, TypeScript, JavaScript, Java, SQL, HTML/CSS} \\
     \textbf{Machine Learning}{: PyTorch, Hugging Face Transformers, TensorFlow, Keras, BERT/DistilBERT, Qwen (ongoing research), LSTMs, CNNs, ResNets, GPU training, model evaluation} \\
-    \textbf{AI Safety \& Security}{: adversarial evaluation, PGD attacks, certified robustness, threat modeling, differential privacy, neural-network verification, empirical and certified evaluation} \\
-    \textbf{Optimization}{: CROWN, Dual-CROWN, alpha-beta-CROWN, LP/SOCP relaxations} \\
+    \textbf{ML Evaluation \& Safety}{: model benchmarking, adversarial evaluations, failure analysis, ablation studies, sensitivity analysis, threat modeling, certified robustness, differential privacy} \\
+    \textbf{Research Engineering}{: experimental design, reproducible ML pipelines, statistical evaluation, numerical optimization, GPU computing, LP/SOCP relaxations} \\
     \textbf{Backend \& Systems}{: gRPC, Protocol Buffers, RabbitMQ, Node.js, Express, Spring Boot, REST APIs, microservices, PostgreSQL} \\
-    \textbf{Cloud \& DevOps}{: Git, AWS, Docker, Kubernetes, Jenkins, Ansible, Azure, Google Cloud, UrbanCode Deploy} \\
+    \textbf{Cloud \& DevOps}{: Git, Linux, SSH, AWS, Docker, Kubernetes, Jenkins, Ansible, Azure, Google Cloud, UrbanCode Deploy} \\
     \textbf{Frontend}{: React, React Native}
   }}
 \end{itemize}
