@@ -115,25 +115,7 @@
 %-----------EXPERIENCE-----------
 \section{Experience}
 \resumeSubHeadingListStart
-  \resumeSubheading
-    {Full-Stack Developer Intern}{Jan. 2022 -- Aug. 2022}
-    {Rogers Communications}{Brampton, ON}
-    \resumeItemListStart
-      \resumeItem{Developed web interfaces in \textbf{React} and mobile application features in \textbf{React Native} using \textbf{TypeScript}, improving workflows for laboratory technicians.}
-      \resumeItem{Built \textbf{RESTful APIs with Java and Spring Boot} to retrieve backend data and populate internal databases.}
-      \resumeItem{Automated recurring workflows, reducing technician completion time by \textbf{more than two hours per day}.}
-      \resumeItem{Mentored incoming developers on feature development, API integration, and internal development workflows.}
-    \resumeItemListEnd
-
-  \resumeSubheading
-    {Robotic Process Automation Developer Intern}{May 2021 -- Dec. 2021}
-    {Royal Bank of Canada (RBC)}{Toronto, ON}
-    \resumeItemListStart
-      \resumeItem{Developed automated testing pipelines using \textbf{Python and Selenium}, improving reproducibility and reducing manual application assessments from \textbf{eight hours to one hour per week}.}
-      \resumeItem{Developed \textbf{Ansible deployment scripts} for multi-tier applications across RBC infrastructure.}
-      \resumeItem{Integrated \textbf{Jenkins, Jira, and UrbanCode Deploy} to automate deployment workflows and improve release consistency.}
-    \resumeItemListEnd
-  \resumeSubheading
+\resumeSubheading
     {Machine Learning Research Assistant}{Sep. 2023 -- Present}
     {Toronto Metropolitan University}{Toronto, ON}
     \resumeItemListStart
@@ -153,8 +135,25 @@
       \resumeItem{Developed hands-on demonstrations with \textbf{Python, PyTorch, and Hugging Face Transformers} on model evaluation, adversarial testing, and interpreting robustness guarantees.}
     \resumeItemListEnd
 
-\resumeSubHeadingListEnd
+  \resumeSubheading
+    {Full-Stack Developer Intern}{Jan. 2022 -- Aug. 2022}
+    {Rogers Communications}{Brampton, ON}
+    \resumeItemListStart
+      \resumeItem{Developed web interfaces in \textbf{React} and mobile application features in \textbf{React Native} using \textbf{TypeScript}, improving workflows for laboratory technicians.}
+      \resumeItem{Built \textbf{RESTful APIs with Java and Spring Boot} to retrieve backend data and populate internal databases.}
+      \resumeItem{Automated recurring workflows, reducing technician completion time by \textbf{more than two hours per day}.}
+      \resumeItem{Mentored incoming developers on feature development, API integration, and internal development workflows.}
+    \resumeItemListEnd
 
+  \resumeSubheading
+    {Robotic Process Automation Developer Intern}{May 2021 -- Dec. 2021}
+    {Royal Bank of Canada (RBC)}{Toronto, ON}
+    \resumeItemListStart
+      \resumeItem{Developed automated testing pipelines using \textbf{Python and Selenium}, improving reproducibility and reducing manual application assessments from \textbf{eight hours to one hour per week}.}
+      \resumeItem{Developed \textbf{Ansible deployment scripts} for multi-tier applications across RBC infrastructure.}
+      \resumeItem{Integrated \textbf{Jenkins, Jira, and UrbanCode Deploy} to automate deployment workflows and improve release consistency.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
 \newpage
 
 %-----------PUBLICATIONS AND PRESENTATIONS-----------
