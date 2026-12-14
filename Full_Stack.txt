@@ -1,0 +1,45 @@
+Daniel Sadig | Full-Stack Developer
+Toronto, ON | 416-618-4245 | daniel.sadig@gmail.com
+https://www.linkedin.com/in/daniel-sadig-33b93a197/
+https://github.com/SadigDaniel
+https://sadigdanielportfolio.com/
+
+Full-stack developer with 16 months of experience at Rogers and RBC building web and mobile features, REST APIs and automated tests. My graduate research focused on testing how reliably AI systems make decisions.
+
+SOFTWARE DEVELOPMENT EXPERIENCE
+
+Rogers Communications | Full-Stack Developer Intern | Jan 2022 – Aug 2022
+- Built React web interfaces and React Native mobile features in TypeScript for lab technicians. Automated recurring tasks that saved technicians more than two hours per day.
+- Developed Java and Spring Boot REST APIs to retrieve service data and populate internal databases. Mentored new developers on integrating APIs into application features.
+
+Royal Bank of Canada | Robotic Process Automation Developer Intern | May 2021 – Dec 2021
+- Automated application tests with Python and Selenium, cutting manual testing from eight hours to one hour per week.
+- Wrote Ansible scripts for multi-tier deployments and connected Jenkins, Jira and UrbanCode Deploy to automate releases.
+
+SELECTED SOFTWARE PROJECTS
+
+Patient Appointment Booking App | Node.js, Express, PostgreSQL
+https://github.com/coe70A/patient-booking-app-backend
+- Fixed an appointment lookup by passing the patient ID from the Express route into a parameterized SQL query. The API now returns bookings for the requested patient.
+- Updated the doctor lookup to return the doctor’s ID alongside profile and clinic details.
+
+Task Manager | React, Node.js, Express, PostgreSQL
+https://github.com/CPS714/task-manager-frontend
+- Built a React calendar that displays tasks by scheduled date. Added a completed-tasks view and validated completion status with Joi before saving it in PostgreSQL.
+
+AI RESEARCH AND TEACHING
+
+Toronto Metropolitan University | Machine Learning Research Assistant | Sep 2023 – Present
+- Used ChatGPT to draft changes to a Python neural network verifier. Compared CPU and GPU results on the same inputs to investigate differences in robustness bounds.
+- Trained an ACAS Xu collision-avoidance agent in PyTorch and tested its decisions under simulated sensor errors. Published CEAR, my first-author paper on vision model robustness, at Canadian AI 2026.
+- Co-taught graduate Secure Machine Learning, including hands-on lessons in model evaluation and knowledge distillation (Sep 2024 – Apr 2025).
+- Co-authored Certified Robustness via Sparse Second-Order Cone Relaxations. M. Maleki, D. Sadig, R. Sidibomma, M. Fazlyab, A. Adibi, and R. Samavi. arXiv preprint arXiv:2610.16016, 2026.
+
+TECHNICAL SKILLS
+Languages & frameworks | TypeScript, JavaScript, Python, Java, SQL, React, React Native, Node.js, Express
+Data & delivery | PostgreSQL, MySQL, RabbitMQ, AWS, Docker, Git, Jenkins, Ansible, Selenium
+
+EDUCATION
+Toronto Metropolitan University
+MASc, Electrical and Computer Engineering, GPA 4.07/4.33 (Sep 2026)
+BEng, Software Engineering, with Distinction (Apr 2023)
