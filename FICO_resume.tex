@@ -1,0 +1,258 @@
+%-------------------------
+% Resume in LaTeX
+% Daniel Sadig
+% Based on: https://github.com/sb2nov/resume
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Make generated PDF machine-readable and ATS-parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \small #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.28in]
+}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+% Resume starts here
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Daniel Sadig} \\ \vspace{2pt}
+    \small
+    416-618-4245 $|$
+    \href{mailto:daniel.sadig@gmail.com}{\underline{daniel.sadig@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/daniel-sadig-33b93a197/}
+         {\underline{linkedin.com/in/daniel-sadig}} $|$
+    \href{https://github.com/SadigDaniel}
+         {\underline{github.com/SadigDaniel}} $|$
+    \href{https://sadigdanielportfolio.com/}
+         {\underline{sadigdanielportfolio.com}}
+\end{center}
+
+%-----------RESEARCH PROFILE-----------
+\section{Professional Profile}
+\small{Research engineer with a MASc specializing in \textbf{formal neural-network verification, mathematical optimization, and trustworthy AI}. Over two years of research experience developing certified robustness guarantees, convex relaxations, and Python/PyTorch research prototypes, complemented by 16 months of software engineering experience at RBC and Rogers. Co-developed an SOCP verifier for neural-network decision robustness and investigated GPU-accelerated certification. Experienced in translating mathematical formulations into reproducible experiments, communicating technical concepts through graduate-level teaching, and developing open-source research implementations.}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Toronto Metropolitan University}{Sep. 2026}
+    {Master of Applied Science (M.A.Sc.) in Machine Learning\quad \textbf{GPA: 4.07/4.33}}{Toronto, ON}
+  \resumeSubheading
+    {Toronto Metropolitan University}{April 2023}
+    {Bachelor of Engineering in Software Engineering, with Distinction}{Toronto, ON}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Machine Learning Research Assistant}{Sep. 2023 -- Present}
+    {Toronto Metropolitan University}{Toronto, ON}
+    \resumeItemListStart
+      \resumeItem{Developed reproducible \textbf{Python/PyTorch evaluation pipelines} for model training, adversarial testing, and automated benchmarking; research spans computer vision models, \textbf{AI agents}, and \textbf{large language models (LLMs)}.}
+      \resumeItem{Developed \textbf{CEAR}, an ensemble defense combining Gaussian augmentation, knowledge distillation, and randomized smoothing; published at \textbf{Canadian AI 2026 (PMLR)}.}
+      \resumeItem{Conceived the \textbf{Dual-CROWN certified-training objective} and co-developed a sparse SOCP regularizer and \textbf{formal neural-network verifier} using convex relaxations to establish provable robustness guarantees.}
+      \resumeItem{Conducted \textbf{model failure analysis, ablation studies, and sensitivity experiments}, investigating numerical solver behavior, robustness bounds, and computational performance.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Graduate Course Instructor}{Sep. 2024 -- April 2025}
+    {Toronto Metropolitan University}{Toronto, ON}
+    \resumeItemListStart
+      \resumeItem{Co-designed and delivered graduate-level \textbf{Secure Machine Learning}, covering AI and LLM fundamentals, adversarial threat models, differential privacy, and certified robustness.}
+      \resumeItem{Taught \textbf{knowledge distillation}, teacher--student training, \textbf{randomized smoothing}, and adversarial training through practical model-building lessons.}
+      \resumeItem{Developed hands-on demonstrations with \textbf{Python, PyTorch, and Hugging Face Transformers} on model evaluation, adversarial testing, and interpreting robustness guarantees.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Full-Stack Developer Intern}{Jan. 2022 -- Aug. 2022}
+    {Rogers Communications}{Brampton, ON}
+    \resumeItemListStart
+      \resumeItem{Developed web interfaces in \textbf{React} and mobile application features in \textbf{React Native} using \textbf{TypeScript}, improving workflows for laboratory technicians.}
+      \resumeItem{Built \textbf{RESTful APIs with Java and Spring Boot} to retrieve backend data and populate internal databases.}
+      \resumeItem{Automated recurring workflows, reducing technician completion time by \textbf{more than two hours per day}.}
+      \resumeItem{Mentored incoming developers on feature development, API integration, and internal development workflows.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Robotic Process Automation Developer Intern}{May 2021 -- Dec. 2021}
+    {Royal Bank of Canada (RBC)}{Toronto, ON}
+    \resumeItemListStart
+      \resumeItem{Developed automated testing pipelines using \textbf{Python and Selenium}, improving reproducibility and reducing manual application assessments from \textbf{eight hours to one hour per week}.}
+      \resumeItem{Developed \textbf{Ansible deployment scripts} for multi-tier applications across RBC infrastructure.}
+      \resumeItem{Integrated \textbf{Jenkins, Jira, and UrbanCode Deploy} to automate deployment workflows and improve release consistency.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\newpage
+
+%-----------PUBLICATIONS AND PRESENTATIONS-----------
+\section{Selected Publications \& Research Presentations}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{\href{https://arxiv.org/pdf/2610.16016}{Certified Robustness via Sparse Second-Order Cone Relaxations}}}
+    {AISTATS 2027 submission}
+    \resumeItemListStart
+      \resumeItem{M. Maleki, \textbf{D. Sadig}, R. Sidibomma, M. Fazlyab, A. Adibi, and R. Samavi. \textit{arXiv preprint arXiv:2610.16016}, 2026.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/SadigDaniel/SOCP/tree/main}{CoRe-CROWN: Conic-Regularized Certified Robust Training}}}
+    {AAAI 2027 submission}
+  \resumeProjectHeading
+    {\textbf{\href{https://proceedings.mlr.press/v318/sadig26a.html}{CEAR: Certified Ensemble Adversarial Robustness in DNNs}}}
+    {Canadian AI 2026}
+    \resumeItemListStart
+      \resumeItem{\textbf{D. Sadig}, M. Maleki, H. Karimi, and R. Samavi. \textit{Proceedings of Machine Learning Research}, vol. 318, pp. 624--635, 2026.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{\href{https://assets.pubpub.org/z200o9ps/Sadig-01716796814769.pdf}{Certified Robustness Guarantee for Ensemble Networks}}}
+    {Canadian AI 2024}
+    \resumeItemListStart
+      \resumeItem{\textbf{D. Sadig} and R. Samavi. \textit{37th Canadian Conference on Artificial Intelligence}, 2024.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{\href{https://www.linkedin.com/feed/update/urn:li:activity:7220118574781095939/}{Robustness Guarantee for Hybrid Empirical and Certified Methods}}}
+    {Vector Institute Workshop, 2024}
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Selected ML Research \& Engineering Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/SadigDaniel/SOCP-Verifier}{SOCP Neural Network Verifier}}}
+    {Python, PyTorch, CVXPY}
+    \resumeItemListStart
+      \resumeItem{Co-developed \textbf{formal verification of neural-network decision margins} using sparse second-order cone relaxations and mathematical certificates; benchmarked guarantees and runtime against $\alpha$-$\beta$-CROWN.}
+      \resumeItem{Developing a \textbf{GPU-accelerated SOCP solver}, investigating CPU/GPU numerical discrepancies, certificate quality, and computational bottlenecks.}
+      \resumeItem{\textbf{Formally verified ACAS Xu advisory networks using SOCP}, checking decision robustness against specified bounds on sensor-input perturbations.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/SadigDaniel/SOCP/tree/main/lp_mnist_dual/ACAS_XU}{ACAS Xu: Agentic Aircraft Collision Avoidance}}}
+    {Python, PyTorch}
+    \resumeItemListStart
+      \resumeItem{Built an \textbf{agentic collision-avoidance policy} that observes simulated aircraft states, selects turn advisories, and feeds actions back into subsequent decisions in a closed loop.}
+      \resumeItem{Trained student networks through \textbf{imitation learning} from pretrained ACAS Xu teachers; evaluated advisory accuracy and aircraft separation under bounded range and bearing uncertainty.}
+      \resumeItem{Adapted our \textbf{sparse SOCP regularizer} to ACAS Xu networks, improving \textbf{robust accuracy compared with state-of-the-art training baselines}.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/SadigDaniel/SOCP}{CoRe-CROWN: Conic-Regularized Certified Robust Training}}}
+    {Python, PyTorch}
+    \resumeItemListStart
+      \resumeItem{Designed the \textbf{Dual-CROWN training objective} and co-developed a sparse SOCP-derived regularizer to account for neuron interactions during certified robust training.}
+      \resumeItem{Built controlled experiments and ablations comparing clean accuracy, PGD robustness, and certified accuracy across training methods using $\alpha$-$\beta$-CROWN.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Co-Evolution in AI Agent Ecosystems}}
+    {Research in progress}
+    \resumeItemListStart
+      \resumeItem{Co-authoring a survey of \textbf{LLM-based agents and multi-agent reinforcement learning}, examining peer learning, shared experience, adaptive routing, and collective behavior.}
+      \resumeItem{Investigating agent safety evaluation, including correlated failures, joint-release risk, and finite-horizon safety.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/SadigDaniel/ML_AI-Code--Python-/tree/main/QuestionAndAnswer}{DistilBERT Question Answering}}}
+    {Python, PyTorch, Hugging Face Transformers}
+    \resumeItemListStart
+      \resumeItem{Built an \textbf{extractive question-answering system} using DistilBERT and a bidirectional GRU; implemented SQuAD preprocessing and answer-span evaluation with Hugging Face Transformers.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------AWARDS-----------
+\section{Awards \& Academic Distinctions}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Governor General's Gold Medal -- Nominee}}{2026}
+  \resumeProjectHeading
+    {\textbf{TMU Graduate Fellowship Award}, Toronto Metropolitan University}{2023 -- 2026}
+  \resumeProjectHeading
+    {\textbf{Entrance Scholarship}, Ryerson University}{2019 -- 2023}
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages}{: Python, TypeScript, JavaScript, Java, SQL} \\
+    \textbf{Machine Learning}{: PyTorch, TensorFlow, Hugging Face Transformers, DistilBERT, CNNs, ResNets, Computer Vision, Vision Transformers, LLMs} \\
+    \textbf{ML Evaluation \& Safety}{: adversarial evaluation, PGD, certified robustness, failure analysis, ablation studies, sensitivity analysis, differential privacy} \\
+    \textbf{Formal Verification \& Optimization}{: neural-network verification, convex optimization, duality, LP/SOCP relaxations, mathematical certificates, CVXPY, GPU computing} \\
+    \textbf{Software \& Systems}{: React, React Native, Node.js, Spring Boot, REST APIs, gRPC, RabbitMQ, PostgreSQL} \\
+    \textbf{Tools \& DevOps}{: Git, Linux, Docker, AWS, Jenkins, Ansible}
+  }}
+\end{itemize}
+
+\end{document}
+
